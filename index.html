@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-clip">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>RAG Holdings | All Links — Websites, Social Media & Leadership</title>
+  <meta name="description" content="Every official RAG Holdings link in one place: websites, social media, leadership profiles, offices and WhatsApp contacts across UAE, Qatar, Singapore and India." />
+  <meta name="theme-color" content="#001024" />
+  <meta property="og:title" content="RAG Holdings — All Links" />
+  <meta property="og:description" content="Websites, social media, leadership and offices of RAG Holdings in one place." />
+  <meta property="og:image" content="https://founderstable.ragroup.ae/assets/img/rag-biz-hq-lounge.webp" />
+  <link rel="icon" href="https://www.ragroup.ae/media/2026/05/HOLDINGS-trim.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+          colors: {
+            navy: { 950: '#000a18', 900: '#001024', 800: '#04193a', 700: '#0a2550', 600: '#123264' },
+            gold: { 300: '#f6e5b2', 400: '#e4c886', 500: '#c9a257', 600: '#b38a3f', 700: '#8a692c' },
+          },
+          screens: { xs: '400px', '3xl': '1800px' },
+          keyframes: {
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-14px)' } },
+            shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+          },
+          animation: {
+            float: 'float 7s ease-in-out infinite',
+            shimmer: 'shimmer 6s linear infinite',
+            marquee: 'marquee 40s linear infinite',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Alpine.js (+ intersect plugin for scroll reveals) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.x.x/dist/cdn.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+  <style type="text/tailwindcss">
+    @layer base {
+      html { -webkit-tap-highlight-color: transparent; }
+      body { @apply bg-navy-900 text-white font-sans antialiased overflow-x-clip; }
+      ::selection { @apply bg-gold-500 text-navy-900; }
+    }
+    @layer components {
+      .gold-text {
+        background: linear-gradient(100deg, #c49b50 0%, #f4e2ad 28%, #d9b46a 52%, #b98c42 74%, #ecd497 100%);
+        background-size: 200% auto;
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      .gold-sheen { background: linear-gradient(110deg, #a47a33 0%, #d2a95c 20%, #f6e5b2 42%, #dbb86d 58%, #b38a3f 80%, #e4c886 100%); background-size: 200% auto; }
+      .glass { @apply bg-white/[0.04] backdrop-blur-xl border border-white/10; }
+      .card { @apply glass rounded-3xl transition duration-500 hover:border-gold-500/40 hover:bg-white/[0.07]; }
+      .eyebrow { @apply inline-flex items-center gap-3 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.3em] text-gold-400; }
+      .eyebrow::before { content: ''; @apply block h-px w-8 bg-gold-500/70; }
+      .btn-gold { @apply gold-sheen inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-navy-900 shadow-[0_10px_40px_-10px_rgba(201,162,87,.6)] transition hover:scale-[1.03] hover:bg-[position:100%_0] focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-navy-900; }
+      .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:border-gold-400 hover:text-gold-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300; }
+      .icon-btn { @apply grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/10 bg-white/5 text-white/70 transition hover:border-gold-400 hover:text-gold-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300; }
+      .reveal { @apply opacity-0 translate-y-6 transition duration-700 ease-out; }
+      .reveal.in { @apply opacity-100 translate-y-0; }
+    }
+    [x-cloak] { display: none !important; }
+    .grain::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .06; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; } .no-scrollbar { scrollbar-width: none; }
+    /* ===== Motion system ===== */
+    :root { --ease-out: cubic-bezier(.16,1,.3,1); --ease-io: cubic-bezier(.77,0,.18,1); }
+    .reveal { transition-timing-function: var(--ease-out) !important; transition-duration: 1s !important; }
+    .reveal[data-reveal="scale"] { transform: scale(.94); }
+    .reveal[data-reveal="left"]  { transform: translateX(-40px); }
+    .reveal[data-reveal="right"] { transform: translateX(40px); }
+    .reveal.in[data-reveal] { transform: none; }
+
+    /* Split-word headline reveal */
+    .split .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+    .split .w > span { display: inline-block; transform: translateY(110%) rotate(4deg); transform-origin: 0 100%; transition: transform 1.1s var(--ease-out); transition-delay: calc(var(--i, 0) * 70ms + var(--d, 0ms)); }
+    .split.in .w > span { transform: none; }
+
+    /* Image curtain reveal + parallax */
+    .curtain { clip-path: inset(100% 0 0 0 round 1.5rem); transition: clip-path 1.3s var(--ease-io); }
+    .curtain.in { clip-path: inset(0 0 0 0 round 0); }
+    .curtain img { scale: 1.25; transition: scale 1.6s var(--ease-out), transform .9s var(--ease-out); }
+    .curtain.in img { scale: 1.08; }
+    [data-parallax] { will-change: translate; }
+
+    /* Hero card deal-in */
+    .deal { opacity: 0; translate: 0 140px; transition: translate 1.2s var(--ease-out), opacity .9s ease, transform .6s var(--ease-out), border-color .3s, box-shadow .5s; }
+    .dealt .deal { opacity: 1; translate: 0 0; }
+
+    /* Preloader */
+    .preloader { transition: clip-path 1s var(--ease-io), visibility 0s 1s; clip-path: inset(0 0 0 0); }
+    .preloader.done { clip-path: inset(0 0 100% 0); visibility: hidden; }
+    .preloader .bar { animation: load 1.2s var(--ease-io) forwards; }
+    @keyframes load { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+    /* Custom cursor (fine pointers only) */
+    .cursor-dot, .cursor-ring { position: fixed; left: 0; top: 0; pointer-events: none; z-index: 100; border-radius: 9999px; opacity: 0; transition: opacity .3s, width .35s var(--ease-out), height .35s var(--ease-out), background-color .35s, border-color .35s; }
+    .cursor-dot { width: 6px; height: 6px; background: #e4c886; margin: -3px 0 0 -3px; }
+    .cursor-ring { width: 38px; height: 38px; margin: -19px 0 0 -19px; border: 1px solid rgba(228,200,134,.6); }
+    .cursor-ring.hover { width: 64px; height: 64px; margin: -32px 0 0 -32px; background: rgba(228,200,134,.08); border-color: rgba(228,200,134,.9); }
+    @media (pointer: fine) { .has-cursor .cursor-dot, .has-cursor .cursor-ring { opacity: 1; } }
+
+
+    /* Aurora */
+    @keyframes spin-slow { to { transform: translate(-50%, 0) rotate(360deg); } }
+    .aurora { background: conic-gradient(from 0deg, rgba(201,162,87,.0), rgba(201,162,87,.28), rgba(18,50,100,.5), rgba(201,162,87,.0), rgba(228,200,134,.2), rgba(201,162,87,.0)); animation: spin-slow 22s linear infinite; filter: blur(90px); }
+
+    /* Tilt */
+    [x-tilt] { transform-style: preserve-3d; will-change: transform; }
+    .shine { background: radial-gradient(600px circle at var(--mx, 50%) var(--my, 50%), rgba(228,200,134,.14), transparent 40%); opacity: 0; transition: opacity .4s; }
+    .group:hover .shine { opacity: 1; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal, .split .w > span, .deal { opacity: 1 !important; transform: none !important; translate: none !important; }
+      .curtain { clip-path: none !important; } .curtain img { scale: 1 !important; }
+      .preloader { display: none; } .cursor-dot, .cursor-ring { display: none; }
+    }
+  </style>
+</head>
+
+<body x-data="ragLinks()" x-init="init()" :class="{ 'has-cursor': hasCursor, 'overflow-hidden': searchOpen || menuOpen || !loaded }" @keydown.window.prevent.meta.k="openSearch()" @keydown.window.prevent.ctrl.k="openSearch()" @keydown.window.escape="searchOpen = false; menuOpen = false">
+
+  <!-- Preloader -->
+  <div class="preloader fixed inset-0 z-[200] grid place-items-center bg-navy-950" :class="loaded && 'done'" aria-hidden="true">
+    <div class="flex flex-col items-center gap-6">
+      <img src="https://www.ragroup.ae/media/2026/05/HOLDINGS-trim.webp" alt="" class="h-14 w-auto animate-pulse sm:h-16" />
+      <div class="h-px w-40 overflow-hidden bg-white/10"><div class="bar h-full w-full origin-left bg-gradient-to-r from-gold-700 via-gold-300 to-gold-500"></div></div>
+      <span class="text-[10px] font-semibold uppercase tracking-[0.4em] text-white/40">Global Market Entry &amp; Growth</span>
+    </div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="fixed inset-x-0 top-0 z-[60] h-[2px] origin-left bg-gradient-to-r from-gold-700 via-gold-300 to-gold-500" :style="`transform:scaleX(${progress})`"></div>
+
+  <!-- Cursor -->
+  <div class="cursor-dot" x-ref="dot"></div>
+  <div class="cursor-ring" x-ref="ring"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="fixed inset-x-0 top-0 z-50 transition-all duration-500" :class="scrolled ? 'py-2' : 'py-3 sm:py-5'">
+    <div class="mx-auto max-w-7xl px-3 sm:px-6">
+      <div class="flex items-center justify-between gap-3 rounded-full px-3 py-2 pl-5 transition-all duration-500 sm:px-4 sm:pl-6"
+           :class="scrolled ? 'glass bg-navy-900/70 shadow-2xl shadow-black/30' : 'border border-transparent'">
+        <a href="#top" class="flex items-center gap-3" aria-label="RAG Holdings — back to top">
+          <img src="https://www.ragroup.ae/media/2026/05/HOLDINGS-trim.webp" alt="RAG Holdings" class="h-8 w-auto sm:h-9" />
+        </a>
+
+        <nav class="hidden items-center gap-1 lg:flex" aria-label="Main">
+          <template x-for="n in nav" :key="n.id">
+            <a :href="'#' + n.id" class="relative rounded-full px-4 py-2 text-[13px] font-medium transition"
+               :class="active === n.id ? 'text-gold-300' : 'text-white/70 hover:text-white'">
+              <span x-text="n.label"></span>
+              <span class="absolute inset-x-4 -bottom-0.5 h-px origin-left bg-gold-400 transition-transform duration-300" :class="active === n.id ? 'scale-x-100' : 'scale-x-0'"></span>
+            </a>
+          </template>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button @click="openSearch()" class="hidden items-center gap-3 rounded-full border border-white/10 bg-white/5 py-2 pl-4 pr-2 text-sm text-white/50 transition hover:border-gold-500/50 hover:text-white md:flex" aria-label="Search all links">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span>Find a link</span>
+            <kbd class="rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-semibold text-white/60" x-text="isMac ? '⌘K' : 'Ctrl K'"></kbd>
+          </button>
+          <button @click="openSearch()" class="icon-btn md:hidden" aria-label="Search all links">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </button>
+          <a href="https://wa.me/971586046586" target="_blank" rel="noopener" class="btn-gold hidden !px-5 !py-2.5 sm:inline-flex" x-magnetic>Start your journey</a>
+          <button @click="menuOpen = !menuOpen" class="icon-btn lg:hidden" :aria-expanded="menuOpen" aria-label="Open menu">
+            <svg x-show="!menuOpen" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M10 17h10"/></svg>
+            <svg x-show="menuOpen" x-cloak class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div x-show="menuOpen" x-cloak x-transition.opacity.duration.300ms class="fixed inset-0 top-0 -z-10 bg-navy-950/95 backdrop-blur-2xl lg:hidden" @click.self="menuOpen = false">
+      <nav class="flex h-full flex-col justify-center gap-2 px-8" aria-label="Mobile">
+        <template x-for="(n, i) in nav" :key="n.id">
+          <a :href="'#' + n.id" @click="menuOpen = false"
+             class="group flex items-baseline gap-4 border-b border-white/5 py-4 text-3xl font-semibold text-white/80 transition hover:text-gold-300 xs:text-4xl"
+             x-show="menuOpen" x-transition:enter="transition duration-500" x-transition:enter-start="opacity-0 translate-x-6" :style="`transition-delay:${i*60}ms`">
+            <span class="text-xs font-medium text-gold-500" x-text="String(i+1).padStart(2,'0')"></span>
+            <span x-text="n.label"></span>
+          </a>
+        </template>
+        <a href="https://wa.me/971586046586" target="_blank" rel="noopener" class="btn-gold mt-8 w-full !py-4">Start your journey on WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO (centered editorial + card fan) ================= -->
+    <section class="relative isolate overflow-hidden pb-16 pt-28 sm:pb-24 sm:pt-36 lg:pt-40"
+             @mousemove="px = ($event.clientX / innerWidth - .5); py = ($event.clientY / innerHeight - .5)">
+      <!-- Background: fine grid, gold spotlight, horizon line -->
+      <div class="absolute inset-0 -z-20 bg-navy-950"></div>
+      <div class="absolute inset-0 -z-10 opacity-[0.35] [background-image:linear-gradient(rgba(255,255,255,.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.06)_1px,transparent_1px)] [background-size:64px_64px] [mask-image:radial-gradient(ellipse_at_50%_30%,black_20%,transparent_70%)]"></div>
+      <div class="aurora absolute left-1/2 top-[-22rem] -z-10 h-[44rem] w-[44rem] max-w-[160vw] -translate-x-1/2 rounded-full opacity-80"></div>
+      <div class="absolute left-1/2 top-[-18rem] -z-10 h-[40rem] w-[60rem] max-w-[160vw] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(201,162,87,.3),transparent)]"></div>
+      <!-- floating particles -->
+      <template x-for="n in 14">
+        <span class="pointer-events-none absolute -z-10 h-1 w-1 rounded-full bg-gold-300/60 animate-float" :style="`left:${(n*53)%100}%;top:${10+(n*37)%55}%;animation-delay:-${n*.7}s;animation-duration:${6+n%5}s;opacity:${.2+(n%4)/6}`"></span>
+      </template>
+      <div class="absolute inset-x-0 top-[58%] -z-10 h-px bg-gradient-to-r from-transparent via-gold-500/40 to-transparent"></div>
+
+      <div class="mx-auto max-w-7xl px-5 text-center sm:px-6">
+        <!-- Status pill -->
+        <div class="reveal inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.04] py-1.5 pl-2 pr-4 text-[11px] font-medium text-white/70 backdrop-blur sm:text-xs" x-intersect.once="$el.classList.add('in')">
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-400/10 px-2.5 py-1 font-semibold text-emerald-300">
+            <span class="relative flex h-1.5 w-1.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400"></span></span>
+            Verified
+          </span>
+          <span class="truncate">Official link hub · UAE · Qatar · Singapore · India</span>
+        </div>
+
+        <h1 class="split mx-auto mt-7 max-w-5xl text-[clamp(2.1rem,9.4vw,6.5rem)] font-bold leading-[1.02] tracking-[-0.03em]" :class="loaded && 'in'" style="--d:200ms">
+          <span class="whitespace-nowrap"><span class="w"><span style="--i:0">Everything</span></span> <span class="w !overflow-visible"><span style="--i:1" class="relative">RAG.<svg class="absolute -bottom-1 left-0 w-[85%] text-gold-500 sm:-bottom-2" viewBox="0 0 200 12" fill="none" preserveAspectRatio="none"><path d="M2 9C50 3 150 2 198 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" :stroke-dashoffset="loaded ? 0 : 1" style="transition:stroke-dashoffset 1.2s cubic-bezier(.77,0,.18,1) 1.1s"/></svg></span></span></span><br />
+          <span class="whitespace-nowrap"><span class="w"><span style="--i:2" class="gold-text animate-shimmer">One</span></span> <span class="w"><span style="--i:3" class="gold-text animate-shimmer">link</span></span> <span class="w"><span style="--i:4" class="gold-text animate-shimmer">away.</span></span></span>
+        </h1>
+
+        <p class="reveal mx-auto mt-7 max-w-2xl text-base leading-relaxed text-white/60 sm:text-lg" x-intersect.once="$el.classList.add('in')" style="transition-delay:.2s">
+          Websites, social channels, leadership and offices of <strong class="font-semibold text-white">RAG Holdings</strong>, the Global Market Entry &amp; Growth Architects, all in one place.
+        </p>
+
+        <!-- Search + share -->
+        <div class="reveal mx-auto mt-9 flex max-w-xl flex-col gap-3 sm:flex-row" x-intersect.once="$el.classList.add('in')" style="transition-delay:.3s">
+          <button @click="openSearch()" class="group flex flex-1 items-center gap-3 rounded-full border border-white/15 bg-white/[0.06] p-1.5 pl-5 text-left backdrop-blur-xl transition hover:border-gold-500/60">
+            <svg class="h-5 w-5 shrink-0 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="flex-1 truncate text-sm text-white/50">Find any link…</span>
+            <kbd class="hidden rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-white/60 sm:inline" x-text="isMac ? '⌘K' : 'Ctrl K'"></kbd>
+            <span class="btn-gold !px-5 !py-2.5">Search</span>
+          </button>
+          <button @click="share()" class="btn-ghost !py-3.5" aria-label="Share this page">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg>
+            Share
+          </button>
+        </div>
+
+        <!-- Social quick links -->
+        <div class="reveal mt-6 flex flex-wrap items-center justify-center gap-2" x-intersect.once="$el.classList.add('in')" style="transition-delay:.4s">
+          <template x-for="s in socials.holdings.items" :key="s.url">
+            <a :href="s.url" target="_blank" rel="noopener" class="group inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] py-1.5 pl-1.5 pr-3.5 text-xs font-medium text-white/70 transition hover:border-gold-400/60 hover:text-white">
+              <span class="grid h-6 w-6 place-items-center rounded-full text-white" :style="`background:${brand(s.platform)}`"><span class="h-3 w-3" x-html="icon(s.platform)"></span></span>
+              <span x-text="s.platform"></span>
+            </a>
+          </template>
+        </div>
+      </div>
+
+      <!-- Card fan: snap carousel on mobile, fanned deck on desktop -->
+      <div class="reveal relative mt-14 sm:mt-20" x-intersect.once="$el.classList.add('in')" style="transition-delay:.5s">
+        <div class="no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto px-[12vw] pb-6 pt-4 transition-transform duration-700 ease-out lg:justify-center lg:gap-0 lg:overflow-visible lg:px-6 lg:pb-20 lg:pt-10"
+             :class="loaded && 'dealt'"
+             :style="innerWidth >= 1024 ? `transform:translate3d(${px*-18}px,${py*-12}px,0)` : ''">
+          <template x-for="(c, i) in heroCards" :key="c.url">
+            <a :href="c.url" target="_blank" rel="noopener"
+               class="group relative aspect-[3/4] w-[70vw] max-w-[17rem] shrink-0 snap-center overflow-hidden rounded-[1.75rem] border border-white/10 bg-navy-800 deal shadow-2xl shadow-black/50 xs:w-[60vw] lg:hover:shadow-[0_30px_80px_-20px_rgba(201,162,87,.45)] lg:w-[13.5rem] lg:-mx-5 lg:[transform:translateY(var(--y))_rotate(var(--r))] lg:hover:z-30 lg:hover:border-gold-400/70 lg:hover:[transform:translateY(-22px)_rotate(0deg)_scale(1.05)] xl:w-[15rem]"
+               :style="`--r:${(i - 2) * 6}deg;--y:${Math.abs(i - 2) * 22}px;z-index:${10 - Math.abs(i - 2)};transition-delay:${loaded && !dealDone ? 900 + Math.abs(i - 2) * 120 : 0}ms`">
+              <img :src="c.image" :alt="c.title" decoding="async" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110" :style="`object-position:${c.pos || 'center'}`" />
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-transparent"></div>
+              <span class="absolute top-4 rounded-full bg-navy-950/60 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-gold-300 backdrop-blur" :class="i > 2 ? 'left-4 lg:left-auto lg:right-4' : 'left-4'" x-text="c.tag"></span>
+              <span class="absolute top-4 grid h-8 w-8 place-items-center rounded-full bg-white/10 text-white opacity-0 backdrop-blur transition group-hover:opacity-100" :class="i > 2 ? 'right-4 lg:right-auto lg:left-4' : 'right-4'">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+              <div class="absolute inset-x-0 bottom-0 p-5 text-left" :class="i > 2 && 'lg:text-right'">
+                <div class="text-lg font-semibold leading-tight" x-text="c.title"></div>
+                <div class="mt-1 truncate text-xs text-white/55" x-text="pretty(c.url)"></div>
+              </div>
+            </a>
+          </template>
+        </div>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="mx-auto mt-6 max-w-5xl px-5 sm:px-6">
+        <div class="reveal grid grid-cols-2 divide-white/10 rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur sm:grid-cols-4 sm:divide-x" x-intersect.once="$el.classList.add('in'); countUp()">
+          <template x-for="(s, i) in stats" :key="s.label">
+            <div class="px-5 py-5 text-center sm:py-6" :class="i < 2 ? 'border-b border-white/10 sm:border-b-0' : ''">
+              <div class="text-3xl font-bold tabular-nums sm:text-4xl"><span class="gold-text" x-text="(s.shown ?? 0) + s.suffix"></span></div>
+              <div class="mt-1 text-xs text-white/50" x-text="s.label"></div>
+            </div>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards marquee -->
+    <div class="relative overflow-hidden border-y border-white/5 bg-navy-950 py-5">
+      <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-navy-950"></div>
+      <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-navy-950"></div>
+      <div class="flex w-max animate-marquee gap-12 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.25em] text-white/40 sm:text-sm">
+        <template x-for="k in 2">
+          <div class="flex gap-12">
+            <template x-for="t in marquee"><span class="flex items-center gap-12"><span x-text="t"></span><span class="h-1.5 w-1.5 shrink-0 rounded-full bg-gold-500" aria-hidden="true"></span></span></template>
+          </div>
+        </template>
+      </div>
+    </div>
+
+    <!-- ================= WEBSITES ================= -->
+    <section id="websites" class="relative scroll-mt-24 py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-6">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="reveal" x-intersect.once="$el.classList.add('in')">
+            <span class="eyebrow">01 · Websites</span>
+            <h2 class="split mt-4 text-3xl font-bold tracking-tight sm:text-5xl" data-split x-intersect.once="$el.classList.add('in')">Our digital <span class="gold-text">ecosystem</span></h2>
+          </div>
+          <p class="reveal max-w-md text-white/60" x-intersect.once="$el.classList.add('in')">Group sites, regional hubs and campaign microsites — from company formation to the Founders Table podcast.</p>
+        </div>
+
+        <!-- Filter chips -->
+        <div class="no-scrollbar -mx-5 mt-10 flex gap-2 overflow-x-auto px-5 sm:mx-0 sm:flex-wrap sm:px-0">
+          <template x-for="f in siteFilters" :key="f">
+            <button @click="siteFilter = f" class="shrink-0 rounded-full border px-4 py-2 text-sm font-medium transition"
+                    :class="siteFilter === f ? 'border-gold-400 bg-gold-400/10 text-gold-300' : 'border-white/10 text-white/60 hover:border-white/30 hover:text-white'" x-text="f"></button>
+          </template>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+          <template x-for="(w, i) in filteredSites" :key="w.url">
+            <article class="card reveal group relative flex flex-col overflow-hidden" data-reveal="scale" x-tilt
+                     :class="w.featured && siteFilter === 'All' ? 'sm:col-span-2 lg:row-span-2' : ''"
+                     x-intersect.once="$el.classList.add('in')" :style="`transition-delay:${(i % 3) * 110}ms`">
+              <div class="shine pointer-events-none absolute inset-0 z-20"></div>
+              <div class="curtain relative overflow-hidden" x-intersect.once="$el.classList.add('in')" :class="w.featured && siteFilter === 'All' ? 'aspect-[16/9] lg:aspect-auto lg:flex-1 lg:min-h-0' : 'aspect-[16/9]'">
+                <img :src="w.image" :alt="w.title" loading="lazy" decoding="async" data-parallax="0.06" class="absolute inset-0 h-full w-full object-cover group-hover:[transform:scale(1.06)]" :style="`object-position:${w.pos || 'center'}`" />
+                <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/30 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-full bg-navy-900/70 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300 backdrop-blur" x-text="w.tag"></span>
+              </div>
+              <div :class="w.featured && siteFilter === 'All' ? 'lg:flex-none' : 'flex-1'" class="pointer-events-none relative z-10 flex flex-col p-5 sm:p-6 [&_a]:pointer-events-auto [&_button]:pointer-events-auto">
+                <h3 class="text-lg font-semibold sm:text-xl" x-text="w.title"></h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-white/55" x-text="w.desc"></p>
+                <div class="mt-5 flex items-center justify-between gap-3">
+                  <a :href="w.url" target="_blank" rel="noopener" class="group/link inline-flex min-w-0 items-center gap-2 text-sm font-semibold text-gold-300">
+                    <span class="truncate" x-text="pretty(w.url)"></span>
+                    <svg class="h-4 w-4 shrink-0 transition group-hover/link:translate-x-1 group-hover/link:-translate-y-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                  <button @click="copy(w.url)" class="icon-btn !h-9 !w-9" aria-label="Copy link">
+                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                  </button>
+                </div>
+              </div>
+              <a :href="w.url" target="_blank" rel="noopener" class="absolute inset-0 z-0" :aria-label="'Open ' + w.title" tabindex="-1"></a>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOCIAL ================= -->
+    <section id="social" class="relative scroll-mt-24 overflow-hidden bg-navy-950 py-20 sm:py-28">
+      <div class="absolute right-0 top-0 h-96 w-96 rounded-full bg-gold-500/10 blur-[140px]"></div>
+      <div class="relative mx-auto max-w-7xl px-5 sm:px-6">
+        <div class="reveal text-center" x-intersect.once="$el.classList.add('in')">
+          <span class="eyebrow justify-center">02 · Social media</span>
+          <h2 class="split mt-4 text-3xl font-bold tracking-tight sm:text-5xl" data-split x-intersect.once="$el.classList.add('in')">Follow the <span class="gold-text">journey</span></h2>
+          <p class="mx-auto mt-4 max-w-xl text-white/60">Official channels for every RAG brand. Pick a company to see where to find them.</p>
+        </div>
+
+        <!-- Entity tabs -->
+        <div class="mx-auto mt-10 grid max-w-2xl grid-cols-3 gap-1 rounded-2xl border border-white/10 bg-white/[0.03] p-1.5 sm:rounded-full" role="tablist">
+          <template x-for="(e, key) in socials" :key="key">
+            <button @click="socialTab = key" role="tab" :aria-selected="socialTab === key"
+                    class="relative rounded-xl px-2 py-3 text-xs font-semibold transition sm:rounded-full sm:text-sm"
+                    :class="socialTab === key ? 'gold-sheen text-navy-900 shadow-lg' : 'text-white/60 hover:text-white'">
+              <span x-text="e.name"></span>
+            </button>
+          </template>
+        </div>
+
+        <template x-for="(e, key) in socials" :key="key">
+          <div x-show="socialTab === key" x-transition:enter="transition duration-500" x-transition:enter-start="opacity-0 translate-y-4">
+            <p class="mt-6 text-center text-sm text-white/50" x-text="e.tagline"></p>
+            <div class="mt-8 grid grid-cols-1 gap-4 xs:grid-cols-2 lg:grid-cols-5">
+              <template x-for="(s, si) in e.items" :key="s.url">
+                <a :href="s.url" target="_blank" rel="noopener" class="card reveal group relative flex flex-col overflow-hidden p-5 sm:p-6" x-tilt
+                   x-intersect.once="$el.classList.add('in')" :style="`transition-delay:${si * 90}ms`">
+                  <div class="shine pointer-events-none absolute inset-0"></div>
+                  <div class="absolute -right-8 -top-8 h-28 w-28 rounded-full opacity-0 blur-2xl transition duration-500 group-hover:opacity-60" :style="`background:${brand(s.platform)}`"></div>
+                  <div class="relative flex items-center justify-between">
+                    <span class="grid h-12 w-12 place-items-center rounded-2xl text-white shadow-lg transition duration-500 group-hover:scale-110 group-hover:rotate-[-6deg]" :style="`background:${brand(s.platform)}`">
+                      <span class="h-5 w-5" x-html="icon(s.platform)"></span>
+                    </span>
+                    <svg class="h-5 w-5 text-white/30 transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-gold-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </div>
+                  <div class="relative mt-6 text-xs font-semibold uppercase tracking-widest text-white/40" x-text="s.platform"></div>
+                  <div class="relative mt-1 text-[15px] font-semibold leading-snug [overflow-wrap:anywhere]" x-text="s.handle"></div>
+                  <div class="relative mt-1 text-xs text-white/45" x-show="s.note" x-text="s.note"></div>
+                </a>
+              </template>
+            </div>
+          </div>
+        </template>
+      </div>
+    </section>
+
+    <!-- ================= LEADERSHIP ================= -->
+    <section id="leadership" class="relative scroll-mt-24 py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-6">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="reveal" x-intersect.once="$el.classList.add('in')">
+            <span class="eyebrow">03 · Leadership</span>
+            <h2 class="split mt-4 text-3xl font-bold tracking-tight sm:text-5xl" data-split x-intersect.once="$el.classList.add('in')">The people <span class="gold-text">behind RAG</span></h2>
+          </div>
+          <p class="reveal max-w-md text-white/60" x-intersect.once="$el.classList.add('in')">Connect directly with the leadership team building global businesses from Dubai.</p>
+        </div>
+
+        <!-- Founders: two matching spotlight cards -->
+        <div class="mt-12 grid gap-5 md:grid-cols-2">
+          <template x-for="(p, i) in founders" :key="p.name">
+            <article class="reveal group relative isolate flex flex-col overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-navy-800 to-navy-900 transition duration-500 hover:border-gold-500/50 hover:shadow-[0_40px_100px_-30px_rgba(201,162,87,.35)] sm:flex-row md:flex-col xl:flex-row"
+                     :data-reveal="i === 0 ? 'left' : 'right'" x-intersect.once="$el.classList.add('in')" :style="`transition-delay:${i*150}ms`">
+              <div class="curtain relative mx-auto aspect-[10/11] w-full max-w-[500px] shrink-0 overflow-hidden sm:w-[46%] md:w-full xl:w-[46%]" x-intersect.once="$el.classList.add('in')">
+                <img :src="p.photo" :alt="p.name + ', ' + p.role + ', RAG Holdings'" loading="lazy" decoding="async" data-parallax="0.05" class="absolute inset-0 h-full w-full object-cover object-top group-hover:[transform:scale(1.05)]" />
+                <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-navy-900/90 to-transparent sm:hidden md:block xl:hidden"></div>
+                <span class="absolute left-4 top-4 rounded-full border border-gold-400/40 bg-navy-900/70 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-gold-300 backdrop-blur" x-text="p.badge"></span>
+              </div>
+              <div class="relative flex flex-1 flex-col justify-center p-6 sm:p-8">
+                <span class="pointer-events-none absolute right-6 top-2 select-none text-8xl font-bold leading-none text-gold-500/10">“</span>
+                <span class="eyebrow !tracking-[0.22em]" x-text="p.role"></span>
+                <h3 class="mt-3 text-3xl font-bold tracking-tight sm:text-[2rem] xl:text-4xl" x-text="p.name"></h3>
+                <p class="mt-3 text-sm leading-relaxed text-white/60" x-text="p.bio"></p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                  <template x-for="l in p.links" :key="l.url">
+                    <a :href="l.url" target="_blank" rel="noopener" class="btn-ghost !px-4 !py-2.5 !text-xs sm:!text-[13px]">
+                      <span class="h-4 w-4" x-html="icon(l.platform)"></span><span x-text="l.label || l.platform"></span>
+                    </a>
+                  </template>
+                </div>
+              </div>
+            </article>
+          </template>
+        </div>
+
+        <!-- Leadership team: photo cards -->
+        <div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-5">
+          <template x-for="(p, i) in team" :key="p.name">
+            <article class="reveal group relative isolate overflow-hidden rounded-3xl border border-white/10 bg-navy-800 transition duration-500 hover:-translate-y-1 hover:border-gold-500/50"
+                     :class="i === team.length - 1 && team.length % 2 ? 'col-span-2 sm:col-span-1' : ''"
+                     data-reveal="scale" x-intersect.once="$el.classList.add('in')" :style="`transition-delay:${i*90}ms`">
+              <div class="curtain relative mx-auto aspect-[10/11] w-full overflow-hidden" :class="i === team.length - 1 && team.length % 2 ? 'max-sm:max-w-[60%]' : ''" x-intersect.once="$el.classList.add('in')">
+                <img :src="p.photo" :alt="p.name + ', ' + p.role + ', RAG Holdings'" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-top group-hover:[transform:scale(1.06)]" />
+              </div>
+              <div class="relative border-t border-white/5 p-3.5 sm:p-5" :class="i === team.length - 1 && team.length % 2 ? 'max-sm:text-center' : ''">
+                <h3 class="text-sm font-semibold leading-tight sm:text-base" x-text="p.name"></h3>
+                <p class="mt-1 text-[11px] leading-snug text-gold-300/90 sm:text-xs" x-text="p.role"></p>
+                <div class="mt-3 flex gap-2" :class="i === team.length - 1 && team.length % 2 ? 'max-sm:justify-center' : ''" x-show="p.links.length">
+                  <template x-for="l in p.links" :key="l.url">
+                    <a :href="l.url" target="_blank" rel="noopener" class="icon-btn !h-8 !w-8 sm:!h-9 sm:!w-9" :aria-label="p.name + ' on ' + l.platform">
+                      <span class="h-3.5 w-3.5 sm:h-4 sm:w-4" x-html="icon(l.platform)"></span>
+                    </a>
+                  </template>
+                </div>
+              </div>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LOCATIONS ================= -->
+    <section id="locations" class="relative scroll-mt-24 bg-navy-950 py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-6">
+        <div class="reveal text-center" x-intersect.once="$el.classList.add('in')">
+          <span class="eyebrow justify-center">04 · Locations</span>
+          <h2 class="split mt-4 text-3xl font-bold tracking-tight sm:text-5xl" data-split x-intersect.once="$el.classList.add('in')">Visit us <span class="gold-text">in person</span></h2>
+          <p class="mx-auto mt-4 max-w-xl text-white/60">Business centres across Dubai and Doha, ready on day one.</p>
+        </div>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 sm:gap-5 xl:grid-cols-4">
+          <template x-for="(m, mi) in maps" :key="m.url">
+            <a :href="m.url" target="_blank" rel="noopener" class="card reveal group relative flex flex-col overflow-hidden" x-tilt
+               x-intersect.once="$el.classList.add('in')" :style="`transition-delay:${mi * 110}ms`">
+              <div class="shine pointer-events-none absolute inset-0 z-20"></div>
+              <div class="curtain relative aspect-[3/2] overflow-hidden" x-intersect.once="$el.classList.add('in')">
+                <img :src="m.image" :alt="m.name" loading="lazy" decoding="async" data-parallax="0.05" class="absolute inset-0 h-full w-full object-cover group-hover:[transform:scale(1.08)]" :style="`object-position:${m.pos || 'center'}`" />
+                <span class="absolute left-4 top-4 rounded-full bg-navy-900/70 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300 backdrop-blur" x-text="m.city"></span>
+              </div>
+              <div class="relative p-5 sm:p-6">
+                <h3 class="text-xl font-semibold" x-text="m.name"></h3>
+                <p class="mt-1 text-sm text-white/60" x-text="m.area"></p>
+                <span class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                  Open in Google Maps
+                </span>
+              </div>
+            </a>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="relative scroll-mt-24 overflow-hidden py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-6">
+        <div class="grain relative overflow-hidden rounded-[2rem] border border-gold-500/20 bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 p-7 sm:p-12 lg:p-16">
+          <div class="absolute -right-20 -top-20 h-80 w-80 rounded-full bg-gold-500/20 blur-[100px]"></div>
+          <div class="relative grid gap-10 lg:grid-cols-2 lg:items-center">
+            <div>
+              <span class="eyebrow">05 · Talk to us</span>
+              <h2 class="split mt-4 text-3xl font-bold tracking-tight sm:text-5xl" data-split x-intersect.once="$el.classList.add('in')">Ready to build <span class="gold-text">your business?</span></h2>
+              <p class="mt-5 max-w-md text-white/60">Reach the right RAG team instantly on WhatsApp, or drop us an email.</p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a href="mailto:info@ragroup.ae" class="btn-ghost">
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  info@ragroup.ae
+                </a>
+                <button @click="saveContact()" class="btn-ghost">
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+                  Save contact
+                </button>
+              </div>
+            </div>
+            <div class="grid gap-3">
+              <template x-for="(w, wi) in whatsapps" :key="w.url">
+                <a :href="w.url" target="_blank" rel="noopener" data-reveal="right" x-intersect.once="$el.classList.add('in')" :style="`transition-delay:${wi * 120}ms`" class="reveal group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:border-[#25D366]/60 hover:bg-[#25D366]/10 sm:p-5">
+                  <span class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#25D366] text-white"><span class="h-6 w-6" x-html="icon('WhatsApp')"></span></span>
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold" x-text="w.name"></div>
+                    <div class="text-sm text-white/55" x-text="w.number"></div>
+                  </div>
+                  <svg class="h-5 w-5 shrink-0 text-white/40 transition group-hover:translate-x-1 group-hover:text-[#25D366]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </template>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t border-white/5 bg-navy-950 pb-28 pt-14 sm:pb-14">
+    <div class="mx-auto flex max-w-7xl flex-col items-center gap-6 px-5 text-center sm:px-6 md:flex-row md:justify-between md:text-left">
+      <div class="flex flex-col items-center gap-3 md:items-start">
+        <img src="https://www.ragroup.ae/media/2026/05/HOLDINGS-trim.webp" alt="RAG Holdings" class="h-9 w-auto" />
+        <p class="text-xs text-white/40">Building global businesses from Dubai · UAE · Qatar · Singapore · India</p>
+      </div>
+      <div class="flex gap-2">
+        <template x-for="s in socials.holdings.items.filter(i => i.platform !== 'WhatsApp')" :key="s.url">
+          <a :href="s.url" target="_blank" rel="noopener" class="icon-btn" :aria-label="s.platform"><span class="h-4 w-4" x-html="icon(s.platform)"></span></a>
+        </template>
+      </div>
+      <p class="text-xs text-white/35">© <span x-text="new Date().getFullYear()"></span> RAG Holdings. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating actions -->
+  <div class="fixed bottom-5 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6">
+    <button x-show="scrolled" x-cloak x-transition @click="window.scrollTo({top:0})" class="icon-btn !h-11 !w-11 bg-navy-900/80 backdrop-blur" aria-label="Back to top">
+      <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+    <a href="https://wa.me/971586046586" target="_blank" rel="noopener" class="relative grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl shadow-[#25D366]/30 transition hover:scale-110" aria-label="Chat with RAG Holdings on WhatsApp">
+      <span class="absolute inset-0 animate-ping rounded-full bg-[#25D366] opacity-30"></span>
+      <span class="relative h-7 w-7" x-html="icon('WhatsApp')"></span>
+    </a>
+  </div>
+
+  <!-- ================= SEARCH (command palette) ================= -->
+  <div x-show="searchOpen" x-cloak class="fixed inset-0 z-[60] flex items-start justify-center p-3 pt-[10vh] sm:p-6 sm:pt-[14vh]" role="dialog" aria-modal="true" aria-label="Search all links">
+    <div x-show="searchOpen" x-transition.opacity class="absolute inset-0 bg-navy-950/80 backdrop-blur-md" @click="searchOpen = false"></div>
+    <div x-show="searchOpen" x-transition:enter="transition duration-300" x-transition:enter-start="opacity-0 scale-95 -translate-y-4"
+         class="relative flex max-h-[78vh] w-full max-w-2xl flex-col overflow-hidden rounded-3xl border border-white/10 bg-navy-900 shadow-2xl shadow-black/60">
+      <div class="flex items-center gap-3 border-b border-white/10 px-5">
+        <svg class="h-5 w-5 shrink-0 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input x-ref="search" x-model="query" @keydown.arrow-down.prevent="cursor = Math.min(cursor + 1, results.length - 1)" @keydown.arrow-up.prevent="cursor = Math.max(cursor - 1, 0)"
+               @keydown.enter.prevent="results[cursor] && window.open(results[cursor].url, '_blank')" @input="cursor = 0"
+               type="search" placeholder="Search websites, socials, people, offices…" class="w-full bg-transparent py-5 text-base text-white placeholder-white/35 outline-none" />
+        <button @click="searchOpen = false" class="rounded-lg border border-white/10 px-2 py-1 text-[10px] font-semibold text-white/50">ESC</button>
+      </div>
+      <ul class="flex-1 overflow-y-auto p-2" x-ref="list">
+        <template x-for="(r, i) in results" :key="r.url + r.title">
+          <li>
+            <a :href="r.url" target="_blank" rel="noopener" @mouseenter="cursor = i"
+               class="flex items-center gap-4 rounded-2xl p-3 transition" :class="cursor === i ? 'bg-white/[0.07]' : ''">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl text-white" :style="`background:${brand(r.platform)}`"><span class="h-4 w-4" x-html="icon(r.platform)"></span></span>
+              <div class="min-w-0 flex-1">
+                <div class="truncate text-sm font-semibold" x-text="r.title"></div>
+                <div class="truncate text-xs text-white/45" x-text="r.sub"></div>
+              </div>
+              <span class="hidden shrink-0 rounded-full border border-white/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white/45 sm:inline" x-text="r.group"></span>
+            </a>
+          </li>
+        </template>
+        <li x-show="!results.length" class="px-4 py-12 text-center text-sm text-white/45">No links match “<span x-text="query"></span>”.</li>
+      </ul>
+      <div class="hidden items-center justify-between border-t border-white/10 px-5 py-3 text-[11px] text-white/35 sm:flex">
+        <span><span x-text="results.length"></span> links</span>
+        <span>↑ ↓ to navigate · Enter to open</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div x-show="toast" x-cloak x-transition class="fixed bottom-24 left-1/2 z-[70] -translate-x-1/2 rounded-full border border-gold-500/40 bg-navy-800 px-5 py-3 text-sm font-medium text-gold-300 shadow-2xl sm:bottom-8" role="status" x-text="toast"></div>
+
+  <script>
+    document.addEventListener('alpine:init', () => {
+      const fine = () => matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // 3D tilt + light sheen following the pointer
+      Alpine.directive('tilt', el => {
+        if (!fine()) return;
+        el.addEventListener('mousemove', e => {
+          const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+          el.style.transition = 'transform .15s ease-out, border-color .3s, background-color .3s';
+          el.style.transform = `perspective(900px) rotateX(${(.5 - y) * 7}deg) rotateY(${(x - .5) * 9}deg) translateZ(0)`;
+          el.style.setProperty('--mx', `${x * 100}%`); el.style.setProperty('--my', `${y * 100}%`);
+        });
+        el.addEventListener('mouseleave', () => { el.style.transition = 'transform .7s cubic-bezier(.16,1,.3,1), border-color .3s, background-color .3s'; el.style.transform = ''; });
+      });
+      // Magnetic buttons
+      Alpine.directive('magnetic', el => {
+        if (!fine()) return;
+        el.style.transition = 'translate .5s cubic-bezier(.16,1,.3,1), transform .3s, background-position .5s';
+        el.addEventListener('mousemove', e => { const r = el.getBoundingClientRect(); el.style.translate = `${(e.clientX - r.left - r.width / 2) * .3}px ${(e.clientY - r.top - r.height / 2) * .4}px`; });
+        el.addEventListener('mouseleave', () => el.style.translate = '0 0');
+      });
+    });
+
+    function ragLinks() {
+      const ICONS = {
+        LinkedIn: '<svg viewBox="0 0 24 24" fill="currentColor" class="h-full w-full"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>',
+        Instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-full w-full"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg>',
+        Facebook: '<svg viewBox="0 0 24 24" fill="currentColor" class="h-full w-full"><path d="M9.1 23.69v-7.98H6.63v-3.67H9.1v-1.58c0-4.09 1.85-5.98 5.86-5.98.4 0 .96.04 1.47.1.39.05.77.11 1.14.2v3.32a8.6 8.6 0 0 0-1.39-.04c-.7 0-1.26.1-1.67.31-.29.15-.52.36-.68.62-.26.42-.38 1-.38 1.75v1.3h3.92l-.67 3.67H14.4v8.24C19.4 23.24 24 18.18 24 12.04c0-6.63-5.37-12-12-12S0 5.42 0 12.04c0 5.63 3.87 10.35 9.1 11.65Z"/></svg>',
+        YouTube: '<svg viewBox="0 0 24 24" fill="currentColor" class="h-full w-full"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.87.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>',
+        X: '<svg viewBox="0 0 24 24" fill="currentColor" class="h-full w-full"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.59-6.64 7.59H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg>',
+        WhatsApp: '<svg viewBox="0 0 24 24" fill="currentColor" class="h-full w-full"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35Zm-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88Zm8.41-18.29A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.49-8.41Z"/></svg>',
+        Website: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-full w-full"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+        Maps: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-full w-full"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>',
+      };
+      const BRAND = {
+        LinkedIn: '#0A66C2', Instagram: 'linear-gradient(135deg,#feda75,#fa7e1e 30%,#d62976 60%,#962fbf 80%,#4f5bd5)',
+        Facebook: '#1877F2', YouTube: '#FF0000', X: '#111', WhatsApp: '#25D366',
+        Website: 'linear-gradient(135deg,#d2a95c,#8a692c)', Maps: 'linear-gradient(135deg,#123264,#04193a)',
+      };
+
+      return {
+        scrolled: false, menuOpen: false, searchOpen: false, query: '', cursor: 0, toast: '', active: '',
+        loaded: false, dealDone: false, progress: 0, hasCursor: false,
+        siteFilter: 'All', socialTab: 'holdings',
+        isMac: /Mac|iPhone|iPad/.test(navigator.platform),
+
+        nav: [
+          { id: 'websites', label: 'Websites' },
+          { id: 'social', label: 'Social' },
+          { id: 'leadership', label: 'Leadership' },
+          { id: 'locations', label: 'Locations' },
+          { id: 'contact', label: 'Contact' },
+        ],
+        stats: [
+          { n: 13, suffix: '+', shown: 0, label: 'Years building businesses' },
+          { n: 4, suffix: '', shown: 0, label: 'Countries, one ecosystem' },
+          { n: 3, suffix: '', shown: 0, label: 'Dubai business centres' },
+          { n: 24, suffix: 'h', shown: 0, label: 'Business setup' },
+        ],
+        countries: ['🇦🇪 UAE', '🇶🇦 Qatar', '🇸🇬 Singapore', '🇮🇳 India'],
+        marquee: ['Great Place to Work® Certified', 'Best Workplaces in the Middle East 2026', 'Shortlisted · Arabian Business Industry Awards 2026', 'Certified Incubator · Hamdan Innovation Incubator', 'Global Market Entry & Growth Architects'],
+
+        px: 0, py: 0,
+        heroCards: [
+          { title: 'RAG Biz HQ', tag: 'Business centre', url: 'https://www.ragbizhq.com/', image: 'https://gitex.ragroup.ae/assets/centre-rag-biz-hq.webp' },
+          { title: 'Founders Table', tag: 'Podcast', url: 'https://founderstable.ragroup.ae/', image: 'https://founderstable.ragroup.ae/assets/img/podcast-recording.webp', pos: '50% 40%' },
+          { title: 'RAG Holdings', tag: 'Group site', url: 'https://www.ragroup.ae/', image: 'https://gitex.ragroup.ae/assets/country-uae.webp' },
+          { title: 'RAG at GITEX GLOBAL', tag: 'Event', url: 'https://gitex.ragroup.ae/', image: 'https://gitex.ragroup.ae/assets/hero-founder-skyline.webp' },
+          { title: 'RAG Qatar', tag: 'Doha', url: 'https://ragroup.qa/', image: 'https://gitex.ragroup.ae/assets/country-qatar.webp' },
+        ],
+        siteFilters: ['All', 'Group', 'Regional', 'Campaigns'],
+        sites: [
+          { title: 'RAG Holdings', tag: 'Group', cat: 'Group', featured: true, url: 'https://www.ragroup.ae/', image: 'https://gitex.ragroup.ae/assets/hero-founder-skyline.webp', pos: '50% 55%',
+            desc: 'The group home: company formation, PRO & visas, Golden Visa, office space, market research and legal & compliance — architecting market entry from Dubai.' },
+          { title: 'RAG Biz HQ', tag: 'Business centre', cat: 'Group', url: 'https://www.ragbizhq.com/', image: 'https://gitex.ragroup.ae/assets/centre-rag-biz-hq.webp',
+            desc: 'Premium offices, private suites and flexible workspaces on Sheikh Zayed Road.' },
+          { title: 'RAG Qatar', tag: 'Regional · Qatar', cat: 'Regional', url: 'https://ragroup.qa/', image: 'https://gitex.ragroup.ae/assets/country-qatar.webp', pos: '50% 60%',
+            desc: 'RAG Global Business Hub — company formation and growth services in Doha (Arabic first).' },
+          { title: 'RAG Singapore', tag: 'Regional · Singapore', cat: 'Regional', url: 'https://www.ragroup.ae/services/singapore/', image: 'https://gitex.ragroup.ae/assets/country-singapore.webp',
+            desc: 'Expand into Singapore and Southeast Asia with RAG’s market-entry team.' },
+          { title: 'The Founders Table', tag: 'Podcast', cat: 'Campaigns', url: 'https://founderstable.ragroup.ae/', image: 'https://founderstable.ragroup.ae/assets/img/podcast-recording.webp', pos: '50% 42%',
+            desc: 'Real founders, real stories — the signature podcast of RAG Holdings, recorded at RAG Biz HQ.' },
+          { title: 'RAG at GITEX GLOBAL', tag: 'Event', cat: 'Campaigns', url: 'https://gitex.ragroup.ae/', image: 'https://gitex.ragroup.ae/assets/country-uae.webp', pos: '50% 40%',
+            desc: 'Claim your Founder Pass and book a meeting with RAG during GITEX week in Dubai.' },
+          { title: 'Dubai Fitness Challenge 30×30', tag: 'Community', cat: 'Campaigns', url: 'https://dubai3030calender.ragroup.ae/', image: 'https://founderstable.ragroup.ae/assets/img/rag-biz-hq-lounge.webp',
+            desc: '30 minutes of activity a day for 30 days — join RAG’s Dubai 30×30 calendar.' },
+          { title: 'Founder’s Story — Rassal Ahmed', tag: 'Profile', cat: 'Group', url: 'https://www.ragroup.ae/rassal-ahmed/', image: 'https://www.ragroup.ae/media/2026/06/about-rag-holdings-leadership.webp', pos: '50% 22%',
+            desc: 'The journey and vision of RAG’s Founder & CEO.' },
+          { title: 'Founders Table on RAG Biz HQ', tag: 'Podcast page', cat: 'Campaigns', url: 'https://www.ragbizhq.com/podcast', image: 'https://founderstable.ragroup.ae/assets/img/podcast-studio-glass.webp', pos: '50% 55%',
+            desc: 'Episodes and studio details on the RAG Biz HQ website.' },
+        ],
+
+        socials: {
+          holdings: { name: 'RAG Holdings', tagline: 'The group’s official channels — Founders Table episodes live on YouTube.', items: [
+            { platform: 'LinkedIn', handle: '/company/ragholdings', url: 'https://www.linkedin.com/company/ragholdings' },
+            { platform: 'Instagram', handle: '@ragholdings', url: 'https://www.instagram.com/ragholdings/' },
+            { platform: 'Facebook', handle: 'ragglobalbusinesshub', url: 'https://www.facebook.com/ragglobalbusinesshub/' },
+            { platform: 'YouTube', handle: '@RAGGlobalBusinessHub', url: 'https://www.youtube.com/@RAGGlobalBusinessHub', note: 'Founders Table episodes' },
+            { platform: 'WhatsApp', handle: '+971 58 604 6586', url: 'https://wa.me/971586046586' },
+          ]},
+          bizhq: { name: 'RAG Biz HQ', tagline: 'Premium business centre on Sheikh Zayed Road, Dubai.', items: [
+            { platform: 'LinkedIn', handle: '/company/ragbizhq', url: 'https://www.linkedin.com/company/ragbizhq' },
+            { platform: 'Instagram', handle: '@ragbizhq', url: 'https://www.instagram.com/ragbizhq/' },
+            { platform: 'Facebook', handle: 'ragbizhq', url: 'https://www.facebook.com/ragbizhq' },
+            { platform: 'X', handle: '@ragbizhq', url: 'https://twitter.com/ragbizhq' },
+            { platform: 'WhatsApp', handle: '+971 56 535 2111', url: 'https://wa.me/971565352111' },
+          ]},
+          qatar: { name: 'RAG Qatar', tagline: 'RAG Global Business Hub — Doha, Qatar.', items: [
+            { platform: 'LinkedIn', handle: '/company/rag-global-business-hub', url: 'https://www.linkedin.com/company/rag-global-business-hub' },
+            { platform: 'Instagram', handle: '@rag.globalbusinesshub', url: 'https://www.instagram.com/rag.globalbusinesshub/' },
+            { platform: 'Facebook', handle: 'RAGBusinessGroup', url: 'https://www.facebook.com/RAGBusinessGroup' },
+            { platform: 'YouTube', handle: '@ragqatar', url: 'https://www.youtube.com/@ragqatar' },
+            { platform: 'WhatsApp', handle: '+974 7198 5000', url: 'https://wa.me/97471985000' },
+          ]},
+        },
+
+        leaders: [
+          { name: 'Rassal Ahmed', role: 'Founder & CEO', badge: 'Founder', photo: 'https://www.ragroup.ae/media/2026/06/about-rag-holdings-leadership.webp',
+            bio: 'Founder of RAG Holdings and co-host of The Founders Table, helping entrepreneurs enter the UAE and scale across Qatar, Singapore and India.', links: [
+            { platform: 'LinkedIn', url: 'https://www.linkedin.com/in/rassal-ahmed-68b36538/' },
+            { platform: 'Instagram', label: '@rassal_ahmed', url: 'https://www.instagram.com/rassal_ahmed/' },
+            { platform: 'Website', label: 'Founder story', url: 'https://www.ragroup.ae/rassal-ahmed/' },
+          ]},
+          { name: 'Mohammed Aslam', role: 'Co-Founder & Managing Director', badge: 'Co-Founder', photo: 'https://www.ragroup.ae/media/2026/06/about-rag-holdings-managing-director.webp',
+            bio: 'Co-founder and Managing Director of RAG Holdings, steering the group’s growth across the UAE and Qatar.', links: [
+            { platform: 'LinkedIn', url: 'https://www.linkedin.com/in/mohammed-aslam-qatar' },
+            { platform: 'Instagram', label: '@mohammedaslam_pp', url: 'https://www.instagram.com/mohammedaslam_pp/' },
+          ]},
+          { name: 'Mohammed Rafi T.P.', role: 'Director & Chief Business Officer', photo: 'https://www.ragroup.ae/media/2026/06/mohammed-rafi-business-director-rag-holdings.webp', links: [
+            { platform: 'LinkedIn', url: 'https://www.linkedin.com/in/mohammed-rafi-t-p-942a99b0/' },
+            { platform: 'Instagram', url: 'https://www.instagram.com/rafiwithyou/' },
+          ]},
+          { name: 'Lubna Azeem', role: 'Director, Operations', photo: 'https://www.ragroup.ae/media/2026/06/about-rag-holdings-operations.webp', links: [
+            { platform: 'LinkedIn', url: 'https://www.linkedin.com/in/lubna-azeem/' },
+            { platform: 'Instagram', url: 'https://www.instagram.com/lubnazeem/' },
+          ]},
+          { name: 'Deeraj Rao', role: 'Group Marketing Head', photo: 'https://www.ragroup.ae/media/2026/06/deeraj-rao-marketing-manager-rag-holdings.webp', links: [
+            { platform: 'LinkedIn', url: 'https://www.linkedin.com/in/deerajpnrao/' },
+            { platform: 'Instagram', url: 'https://www.instagram.com/deerajpnrao/' },
+          ]},
+          { name: 'Johnson A.R.', role: 'Chief Financial Officer', photo: 'https://www.ragroup.ae/media/2026/06/about-rag-holdings-cfo.webp', links: [] },
+          { name: 'Noushad Ali', role: 'Corporate Services Manager', photo: 'https://www.ragroup.ae/media/2026/07/179.jpg.webp', links: [] },
+        ],
+        get founders() { return this.leaders.slice(0, 2); },
+        get team() { return this.leaders.slice(2); },
+
+        maps: [
+          { name: 'RAG Biz HQ', city: 'Dubai', area: 'Sheikh Zayed Road', image: 'https://gitex.ragroup.ae/assets/centre-rag-biz-hq.webp',
+            url: 'https://www.google.com/maps/place/RAG+Biz+HQ+%7C+Business+Centre+in+Dubai/data=!4m2!3m1!1s0x0:0x56ec2a0deb76431' },
+          { name: 'RAG Tower', city: 'Dubai', area: 'Al Barsha', image: 'https://gitex.ragroup.ae/assets/centre-rag-tower.webp',
+            url: 'https://maps.app.goo.gl/8knY54L5LEYUueaQ6' },
+          { name: 'RAG Global Business Hub', city: 'Dubai', area: 'Al Qusais', image: 'https://gitex.ragroup.ae/assets/centre-global-business-hub.webp',
+            url: 'https://maps.app.goo.gl/jCJXDozo7gjKpjjL8' },
+          { name: 'RAG Qatar', city: 'Doha', area: 'Company formation in Qatar', image: 'https://gitex.ragroup.ae/assets/country-qatar.webp',
+            url: 'https://www.google.com/maps/place/RAG+Global+Business+Hub+-+Company+formation+in+Qatar/@25.2801995,51.5368094,750m' },
+        ],
+
+        whatsapps: [
+          { name: 'RAG Holdings — Dubai', number: '+971 58 604 6586', url: 'https://wa.me/971586046586' },
+          { name: 'RAG Biz HQ — Dubai', number: '+971 56 535 2111', url: 'https://wa.me/971565352111' },
+          { name: 'RAG Qatar — Doha', number: '+974 7198 5000', url: 'https://wa.me/97471985000' },
+        ],
+
+        /* ---------- computed ---------- */
+        get filteredSites() { return this.siteFilter === 'All' ? this.sites : this.sites.filter(s => s.cat === this.siteFilter); },
+        get allLinks() {
+          const out = [];
+          this.sites.forEach(s => out.push({ title: s.title, sub: this.pretty(s.url), url: s.url, platform: 'Website', group: 'Website' }));
+          Object.values(this.socials).forEach(e => e.items.forEach(i => out.push({ title: `${e.name} · ${i.platform}`, sub: i.handle, url: i.url, platform: i.platform, group: 'Social' })));
+          this.leaders.forEach(p => p.links.forEach(l => out.push({ title: `${p.name} · ${l.platform === 'Website' ? 'Profile' : l.platform}`, sub: p.role, url: l.url, platform: l.platform, group: 'Leadership' })));
+          this.maps.forEach(m => out.push({ title: m.name, sub: `${m.area}, ${m.city}`, url: m.url, platform: 'Maps', group: 'Location' }));
+          return out;
+        },
+        get results() {
+          const q = this.query.trim().toLowerCase();
+          if (!q) return this.allLinks;
+          const terms = q.split(/\s+/);
+          return this.allLinks.filter(l => { const hay = `${l.title} ${l.sub} ${l.group} ${l.platform}`.toLowerCase(); return terms.every(t => hay.includes(t)); });
+        },
+
+        /* ---------- helpers ---------- */
+        icon(p) { return ICONS[p] || ICONS.Website; },
+        brand(p) { return BRAND[p] || BRAND.Website; },
+        pretty(u) { return u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''); },
+        initials(n) { return n.split(/\s+/).filter(w => /^[A-Za-z]/.test(w)).slice(0, 2).map(w => w[0]).join(''); },
+
+        init() {
+          const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+          // Preloader: finish on load (max 2.2s), then run hero entrance
+          const finish = () => { if (this.loaded) return; this.loaded = true; setTimeout(() => this.dealDone = true, 2200); };
+          if (reduce) finish(); else { addEventListener('load', () => setTimeout(finish, 450)); setTimeout(finish, 2200); }
+
+          // Split section headings into animated words
+          document.querySelectorAll('[data-split]').forEach(el => this.splitWords(el));
+
+          // Scroll: header state, progress bar, parallax, scroll-linked marquee (rAF-throttled)
+          const px = [...document.querySelectorAll('[data-parallax]')];
+          let ticking = false;
+          const onScroll = () => {
+            if (ticking) return; ticking = true;
+            requestAnimationFrame(() => {
+              const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+              this.scrolled = y > 40; this.progress = h > 0 ? y / h : 0;
+              if (!reduce) {
+                document.querySelectorAll('[data-parallax]').forEach(el => {
+                  const r = el.parentElement.getBoundingClientRect();
+                  if (r.bottom < 0 || r.top > innerHeight) return;
+                  const c = (r.top + r.height / 2 - innerHeight / 2) / (innerHeight / 2); // -1..1 across the viewport
+                  const max = r.height * 0.035; // image is scaled 1.08, so it never shows an edge
+                  const t = Math.max(-max, Math.min(max, -c * max * parseFloat(el.dataset.parallax) * 16));
+                  el.style.translate = `0 ${t.toFixed(1)}px`;
+                });
+              }
+              ticking = false;
+            });
+          };
+          onScroll(); addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
+
+          // Custom cursor (mouse / trackpad only)
+          if (!reduce && matchMedia('(pointer: fine)').matches) {
+            this.hasCursor = true;
+            let mx = -100, my = -100, rx = -100, ry = -100;
+            addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; this.$refs.dot.style.transform = `translate3d(${mx}px,${my}px,0)`; }, { passive: true });
+            addEventListener('mouseover', e => this.$refs.ring.classList.toggle('hover', !!e.target.closest('a,button,[role=tab]')));
+            const loop = () => { rx += (mx - rx) * .16; ry += (my - ry) * .16; this.$refs.ring.style.transform = `translate3d(${rx}px,${ry}px,0)`; requestAnimationFrame(loop); };
+            loop();
+          }
+          const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) this.active = e.target.id; }), { rootMargin: '-45% 0px -50% 0px' });
+          this.nav.forEach(n => { const el = document.getElementById(n.id); el && io.observe(el); });
+          this.$watch('cursor', i => this.$nextTick(() => this.$refs.list?.children[i]?.scrollIntoView({ block: 'nearest' })));
+        },
+        splitWords(el) {
+          let i = 0;
+          const walk = node => {
+            [...node.childNodes].forEach(n => {
+              if (n.nodeType === 3) {
+                const gold = n.parentElement.classList.contains('gold-text');
+                const frag = document.createDocumentFragment();
+                n.textContent.split(/(\s+)/).forEach(part => {
+                  if (!part) return;
+                  if (/^\s+$/.test(part)) { frag.append(' '); return; }
+                  const w = document.createElement('span'); w.className = 'w';
+                  const inner = document.createElement('span'); inner.textContent = part; inner.style.setProperty('--i', i++);
+                  if (gold) inner.className = 'gold-text';
+                  w.append(inner); frag.append(w);
+                });
+                n.replaceWith(frag);
+              } else if (n.nodeType === 1) walk(n);
+            });
+          };
+          walk(el);
+          el.querySelectorAll('.gold-text:not(.w > span)').forEach(g => g.classList.remove('gold-text'));
+        },
+        countUp() {
+          if (this._counted) return; this._counted = true;
+          this.stats.forEach((s, k) => {
+            const t0 = performance.now(), dur = 1600 + k * 150;
+            setTimeout(() => s.shown = s.n, dur + 120);
+            const step = () => { const p = Math.min(1, Math.max(0, (performance.now() - t0) / dur)); s.shown = Math.round(s.n * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(step); };
+            requestAnimationFrame(step);
+          });
+        },
+        openSearch() { this.menuOpen = false; this.searchOpen = true; this.query = ''; this.cursor = 0; this.$nextTick(() => this.$refs.search.focus()); },
+        notify(msg) { this.toast = msg; clearTimeout(this._t); this._t = setTimeout(() => this.toast = '', 2200); },
+        async copy(text) {
+          try { await navigator.clipboard.writeText(text); this.notify('Link copied ✓'); }
+          catch { this.notify('Copy not supported on this browser'); }
+        },
+        async share() {
+          const data = { title: 'RAG Holdings — All Links', text: 'Websites, socials and leadership of RAG Holdings', url: location.href };
+          if (navigator.share) { try { await navigator.share(data); } catch {} } else { this.copy(location.href); }
+        },
+        saveContact() {
+          const v = ['BEGIN:VCARD', 'VERSION:3.0', 'FN:RAG Holdings', 'ORG:RAG Holdings',
+            'TEL;TYPE=WORK,VOICE:+971586046586', 'EMAIL;TYPE=WORK:info@ragroup.ae', 'URL:https://www.ragroup.ae/',
+            'X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/company/ragholdings',
+            'X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/ragholdings/',
+            'ADR;TYPE=WORK:;;RAG Biz HQ, Sheikh Zayed Road;Dubai;;;United Arab Emirates', 'END:VCARD'].join('\r\n');
+          const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([v], { type: 'text/vcard' })), download: 'RAG-Holdings.vcf' });
+          a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+          this.notify('Contact card saved ✓');
+        },
+      };
+    }
+  </script>
+</body>
+</html>
